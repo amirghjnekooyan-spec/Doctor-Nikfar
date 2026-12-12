@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطب دکتر نیک‌فر</title>
+    
+    <!-- لینک به فایل CSS -->
+    <link rel="stylesheet" href="./style.css">
+    
+    <!-- لینک فونت وزیرمتن -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <!-- ================= هدر (نوار بالا) ================= -->
+    <header class="navbar container">
+        <div class="logo">
+            <span class="plus">+</span>
+            مطب دکتر نیک‌فر
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#booking" class="active-link">نوبت‌دهی مطب</a>
+            <a href="#address">نشانی مطب</a>
+        </nav>
+
+        <a href="#" class="tracking-btn">
+            <span>👤</span>
+            پیگیری نوبت
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+    <!-- ================= محتوای اصلی ================= -->
+    <main class="container">
+        
+        <!-- کادر آبی روشن (معرفی دکتر + تب‌ها) -->
+        <div class="profile-section">
+            <!-- بخش معرفی دکتر -->
+            <section id="home" class="doctor-hero">
+                
+                <!-- دکمه اشتراک پروفایل (سمت چپ در فیگما) -->
+                <div class="share-profile-box">
+                    <button class="share-btn">
+                        <span>🔗</span> اشتراک پروفایل
+                    </button>
+                    <span class="share-text">پروفایل نمونه</span>
+                </div>
+
+                <!-- اطلاعات دکتر (سمت راست در فیگما) -->
+                <div class="doctor-info">
+                    <div class="breadcrumb">
+                        <span>خانه</span> &lt; <span>متخصص داخلی تهران</span> &lt; <span>دکتر نیک‌فر</span>
+                    </div>
+                    <h1>دکتر نیک‌فر</h1>
+                    <h2>متخصص بیماری‌های داخلی</h2>
+                    <div class="doctor-meta">
+                        <span class="rating">⭐ ۴.۸ (۱۲ نظر)</span>
+                        <span class="location">📍 تهران</span>
+                    </div>
+                </div>
+
+                <!-- باکس عکس دکتر -->
+                <div class="image-container">
+                    <img src="./Friendly Doctor in a Modern Clinic.png" alt="دکتر نیک‌فر" class="doctor-img">
+                </div>
+            </section>
+
+            <!-- منوی تب‌ها -->
+            <div class="tabs-menu">
+                <a href="#booking" class="active">نوبت‌دهی</a>
+                <a href="#info">اطلاعات مطب</a>
+                <a href="#reviews">نظرات بیماران</a>
+                <a href="#about">درباره پزشک</a>
+            </div>
+        </div>
+
+        <!-- ================= بخش نوبت‌دهی (تب فعال) ================= -->
+        <section id="booking" class="content-section active">
+            <div class="booking-container">
+                
+                <!-- ستون راست: کارت نوبت‌دهی -->
+                <div class="booking-main-card">
+                    <div class="card-header">
+                        <div class="header-top">
+                            <div class="title-icon">
+                                <span class="icon-calendar">📅</span>
+                                <h2>نوبت‌دهی مطب</h2>
+                            </div>
+                            <span class="status-badge">✔ نوبت فعال</span>
+                        </div>
+                        <p>ویزیت حضوری در تهران</p>
+                    </div>
+
+                    <div class="alert-box">
+                        <span>ℹ️</span> اولین نوبت خالی: چهارشنبه ۲۲ مهر، ساعت ۱۶:۰۰
+                    </div>
+
+                    <!-- ناوبری تقویم و تیتر -->
+                    <div class="calendar-nav">
+                        <div class="nav-arrows">
+                            <button class="nav-arrow">❮</button>
+                            <button class="nav-arrow">❯</button>
+                        </div>
+                        <h3 class="section-title">روز مراجعه</h3>
+                    </div>
+                    
+                    <!-- دکمه‌های روز -->
+                    <div class="calendar-days">
+                        <button class="day-btn active">
+                            <span class="day-name">چهارشنبه</span>
+                            <span class="day-date">۲۲ مهر</span>
+                            <span class="day-count">۵ نوبت</span>
+                        </button>
+                        <button class="day-btn">
+                            <span class="day-name">پنجشنبه</span>
+                            <span class="day-date">۲۳ مهر</span>
+                            <span class="day-count">تکمیل</span>
+                        </button>
+                        <button class="day-btn">
+                            <span class="day-name">شنبه</span>
+                            <span class="day-date">۲۵ مهر</span>
+                            <span class="day-count">۶ نوبت</span>
+                        </button>
+                        <button class="day-btn">
+                            <span class="day-name">یکشنبه</span>
+                            <span class="day-date">۲۶ مهر</span>
+                            <span class="day-count">۳ نوبت</span>
+                        </button>
+                    </div>
+
+                    <!-- تیتر ساعت‌ها -->
+                    <div class="time-header">
+                        <h3 class="section-title">ساعت‌های آزاد</h3>
+                        <span class="selected-date">چهارشنبه، ۲۲ مهر ۱۴۰۵</span>
+                    </div>
+                    
+                    <!-- دکمه‌های ساعت -->
+                    <div class="time-slots">
+                        <div class="times">
+                            <button class="time-btn">۱۶:۰۰</button>
+                            <button class="time-btn active">✓ ۱۶:۳۰</button>
+                            <button class="time-btn">۱۷:۰۰</button>
+                            <button class="time-btn">۱۷:۳۰</button>
+                            <button class="time-btn">۱۸:۰۰</button>
+                        </div>
+                    </div>
+
+                    <!-- فوتر کارت (خلاصه و دکمه ثبت) -->
+                    <div class="booking-footer">
+                        <div class="selected-summary">
+                            <span class="summary-label">زمان انتخاب شما</span>
+                            <span class="summary-value">چهارشنبه، ۲۲ مهر - ۱۶:۳۰</span>
+                        </div>
+                        <button class="submit-booking-btn">ادامه و ثبت اطلاعات <span>←</span></button>
+                    </div>
+                </div>
+
+                <!-- ستون چپ: کارت‌های آدرس و درباره پزشک -->
+                <div class="sidebar">
+                    
+                    <!-- کارت آدرس -->
+                    <div class="address-card">
+                        <div class="address-header">
+                            <span class="icon-pin">📍</span>
+                            <h3>آدرس مطب</h3>
+                        </div>
+                        <p class="address-title">مطب دکتر نیک‌فر</p>
+                        <p class="address-text">تهران، خیابان ولیعصر، بالاتر از پارک ساعی، ساختمان پزشکان، طبقه ۲</p>
+                        <a href="#" class="contact-btn">📞 تماس با مطب</a>
+                    </div>
+
+                    <!-- کارت درباره پزشک -->
+                    <div class="about-card">
+                        <div class="about-header">
+                            <span class="icon-user">👤</span>
+                            <h3>درباره پزشک</h3>
+                        </div>
+                        <p class="about-text">
+                            دکتر نیک‌فر، متخصص بیماری‌های داخلی، بیماران بزرگسال را برای بررسی علائم و پیگیری بیماری‌های مزمن ویزیت می‌کند.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= بخش نظرات بیماران ================= -->
+        <section id="reviews" class="content-section">
+            <div class="reviews-card">
+                <div class="reviews-header">
+                    <h2>نظرات بیماران</h2>
+                    <span class="rating-badge">⭐ ۴.۸ از ۵</span>
+                </div>
+                <div class="reviews-list">
+                    <div class="review-item">
+                        <span class="review-type">نمونه نظر</span>
+                        <p class="review-text">پزشک با حوصله به توضیحاتم گوش داد و مراحل پیگیری را واضح توضیح داد.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- سایر تب‌ها (خالی) -->
+        <section id="info" class="content-section">
+            <h2>اطلاعات مطب</h2>
+        </section>
+        <section id="about" class="content-section">
+            <h2>درباره پزشک</h2>
+        </section>
+
+    </main>
+
+    <!-- ================= فوتر (پایین صفحه) ================= -->
+    <footer class="footer container">
+        <p>مطب دکتر نیک‌فر • نوبت‌دهی آنلاین</p>
+        <p>اطلاعات و نظرات این صفحه نمونه‌اند.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

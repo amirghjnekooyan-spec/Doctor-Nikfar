@@ -1,0 +1,591 @@
+/* =========================================
+   تنظیمات پایه
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+}
+
+body {
+    background-color: #f9fdfd;
+    color: #0d1b2a;
+    direction: rtl;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================================
+   1. هدر (Navbar)
+   ========================================= */
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.plus {
+    background-color: #2b5ce6;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2b5ce6;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a.active-link {
+    font-weight: 700;
+}
+
+.tracking-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #2b5ce6;
+    border: 1px solid #d1d5db;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* =========================================
+   2. کادر آبی معرفی (Profile Section)
+   ========================================= */
+.profile-section {
+    background-color: #f0f6ff;
+    border-radius: 16px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+}
+
+.doctor-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+/* دکمه اشتراک پروفایل */
+.share-profile-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.share-btn {
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px 20px;
+    color: #2b5ce6;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.share-text {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* اطلاعات دکتر */
+.doctor-info {
+    text-align: right;
+    flex: 1;
+    margin-right: 30px;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.doctor-info h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #0d1b2a;
+    margin-bottom: 5px;
+}
+
+.doctor-info h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+.doctor-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.rating {
+    background-color: #fff5e6;
+    color: #d97706;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.location {
+    color: #5c6b7a;
+    font-size: 14px;
+}
+
+/* عکس دکتر */
+.image-container {
+    width: 140px;
+    height: 160px;
+    background-color: #e3f0ff;
+    border-radius: 16px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 2px solid #d0e5ff;
+}
+
+.doctor-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* منوی تب‌ها */
+.tabs-menu {
+    display: flex;
+    gap: 30px;
+    border-top: 1px solid #e2e8f0;
+    padding: 0 30px;
+    background: #fff; /* در فیگما تب‌ها روی پس زمینه سفید هستند */
+}
+
+.tabs-menu a {
+    text-decoration: none;
+    color: #64748b;
+    font-weight: 500;
+    padding: 15px 0;
+    position: relative;
+    font-size: 15px;
+}
+
+.tabs-menu a.active {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+.tabs-menu a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #1e3a8a;
+}
+
+/* =========================================
+   3. کارت نوبت‌دهی
+   ========================================= */
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+.booking-container {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.booking-main-card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card-header {
+    margin-bottom: 20px;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+.title-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.title-icon h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1a1a1a;
+}
+
+.status-badge {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.card-header p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.alert-box {
+    background-color: #eff6ff;
+    color: #1e3a8a;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.calendar-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.nav-arrows {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-arrow {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #64748b;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.calendar-days {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    overflow-x: auto;
+}
+
+.day-btn {
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 90px;
+    transition: all 0.2s;
+}
+
+.day-btn.active {
+    background-color: #f3f8ff;
+    border-color: #1e3a8a;
+    color: #1e3a8a;
+}
+
+.day-name { font-size: 13px; font-weight: 700; }
+.day-date { font-size: 13px; }
+.day-count { font-size: 11px; color: #64748b; margin-top: 5px; background: #f1f5f9; padding: 2px 8px; border-radius: 10px; }
+.day-btn.active .day-count { background: #dbeafe; color: #1e3a8a; }
+
+.time-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.selected-date {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.times {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.time-btn {
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+.time-btn.active {
+    border-color: #1e3a8a;
+    color: #1e3a8a;
+    background-color: #f3f8ff;
+    font-weight: bold;
+}
+
+.booking-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.selected-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.summary-label { font-size: 12px; color: #64748b; }
+.summary-value { font-size: 15px; font-weight: 700; color: #1e3a8a; }
+
+.submit-booking-btn {
+    background-color: #1e3a8a;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: inherit;
+}
+
+/* =========================================
+   4. ستون چپ (آدرس و درباره پزشک)
+   ========================================= */
+.sidebar {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.address-card, .about-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.address-header, .about-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.address-header span, .about-header span {
+    font-size: 20px;
+    color: #2b5ce6;
+}
+
+.address-header h3, .about-header h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.address-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.address-text, .about-text {
+    font-size: 13px;
+    color: #475569;
+    background-color: #f8fafc;
+    padding: 12px;
+    border-radius: 8px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.contact-btn {
+    display: block;
+    text-align: center;
+    background-color: #f3f8ff;
+    color: #2b5ce6;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 1px solid #d0e5ff;
+    font-size: 14px;
+}
+
+/* =========================================
+   5. بخش نظرات بیماران
+   ========================================= */
+.reviews-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.rating-badge {
+    background: #fef3c7;
+    color: #d97706;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.review-type {
+    color: #2b5ce6;
+    font-weight: 600;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.review-text {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+/* =========================================
+   6. فوتر
+   ========================================= */
+.footer {
+    text-align: right;
+    padding: 20px 0;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #64748b;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* =========================================
+   7. ریسپانسیو
+   ========================================= */
+@media (max-width: 768px) {
+    .navbar { flex-wrap: wrap; }
+    .menu-toggle { display: block; }
+    .nav-links { display: none; width: 100%; flex-direction: column; margin-top: 15px; }
+    .nav-links.active { display: flex; }
+    .tracking-btn { display: none; }
+
+    .doctor-hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 20px;
+    }
+    .doctor-info { margin-right: 0; margin-bottom: 20px; }
+    .doctor-meta { justify-content: center; }
+    .share-profile-box { margin-top: 20px; }
+    
+    .tabs-menu { padding: 0 20px; overflow-x: auto; white-space: nowrap; }
+    
+    .booking-container { flex-direction: column; }
+    .sidebar { width: 100%; }
+    .booking-footer { flex-direction: column; gap: 15px; align-items: stretch; }
+}
